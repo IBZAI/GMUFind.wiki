@@ -20,3 +20,6 @@
 **Submit Ownership Claim:** An owner submits a claim with identifying details to a finder for their lost item to retrieve.
 
 **Verify Email Address:** The student receives a verification link through an external email service and confirms the email is theirs.
+
+## "Includes" Relationship Explained
+The _Register Account_ use case includes _Verify Email Address_ because students must verify their email address in order to complete the registration of their account.

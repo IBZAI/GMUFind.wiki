@@ -23,3 +23,11 @@
 
 ## "Includes" Relationship Explained
 The _Register Account_ use case includes _Verify Email Address_ because students must verify their email address in order to complete the registration of their account.
+
+
+***
+
+
+## Revised Use Case Diagram Sprint 1
+<img width="1000" height="700" alt="revisedUseCase" src="https://github.com/user-attachments/assets/e3a9ef93-bdb4-4494-9de1-cdee7442044a" />
+**Revised Use Case Diagram Explanation:** The revised diagram adds a "Browse Found Items" use case to distinguish between searching/filtering through reported items and viewing the posted items. Sprint 1 implements posting a found item, browsing submitted items, and viewing their details in listing cards side by side under the "Browse Items" tab. Of course, the rest of the use cases would be implemented in future sprints.

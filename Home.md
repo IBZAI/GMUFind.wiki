@@ -24,6 +24,6 @@ Another challenge was connecting both the "Report a Found Item" page and the "Br
 # Implementation Summary
 **FINAL BUILD/MVP FOR SPRINT 1 IS IN "browse-items" BRANCH**
 * **web/index.html:** Defines the "Browse Items" page, it holds the header along with the reported found items. 
-* **web/report.html:** Defines the page holding the item report form which has input fields for item type, description, date found, location found, and holding location. Also includes an input field for image files only (meant for the found item image). 
-* **web/script.js:** Collects item information inputted into the form in report.html and stores in sessionStorage. The stored info is then displayed on the "Browse Items" page.
+* **web/report.html:** Defines the page holding the item report form which has input fields for item type, description, date found, location found, and holding location while also including an input field for image files only (meant for the found item image). 
+* **web/script.js:** Collects item information inputted into the form in report.html and stores in sessionStorage then the stored info is displayed on the "Browse Items" page.
 * **web/style.css:** Defines colors, fonts, spacing and formatting of the website.

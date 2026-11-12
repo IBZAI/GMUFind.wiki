@@ -1,5 +1,5 @@
 ## Change Log
-For the fourth deliverable, we started changing GMUFind from using browser session storage (for the sake of concept proof) to a layered design with a user interface, an Express application layer, and SQLite database storage. This change was made to meet the requirements of Deliverable 04 for server business logic and a database. 
+For the fourth deliverable (November 10th), we started changing GMUFind from using browser session storage (for the sake of concept proof) to a layered design with a user interface, an Express application layer, and SQLite database storage. This change was made to meet the requirements of Deliverable 04 for server business logic and a database. 
 
 We added an Express server for submitting and retrieving item reports. The server checks that the required fields are filled before accepting a report. We also connected the "Browse Items" page to retrieve item reports from said server. The item reports are then stored with SQLite and remain available even after restarting the server.
 

@@ -17,3 +17,8 @@ Of course, GitHub was used to manage changes, work on separate branches, and com
 * **Rikin:** 
 * **Edison:**
 * **Ajay:**  
+
+## Software Reuse
+We reused the HTML and CSS from our first sprint (Deliverable 03). This includes the header, navigation, report form, and "Browse Items" page card. These components were all developed by our team. 
+
+Reusing these components was beneficial as it reduced the amount of code we needed to write for this deliverable and let us focus on the backend by adapting the preexisting JavaScript to communicate with Express and replace session storage with SQLite. 

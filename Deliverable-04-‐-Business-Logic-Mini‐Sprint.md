@@ -14,6 +14,11 @@ Of course, GitHub was used to manage changes, work on separate branches, and com
 
 ## Contributions and Design Decisions
 * **Idris:** Developed the Express server, established GET and POST routes, and checks for the required fields.
+
+**Design Diagrams:** https://github.com/IBZAI/GMUFind/tree/final-deliverable-4/docs/diagrams/idris
+
+**Source Code:** https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/server.js
+
 * **Rikin:** 
 * **Edison:**
 * **Ajay:**  

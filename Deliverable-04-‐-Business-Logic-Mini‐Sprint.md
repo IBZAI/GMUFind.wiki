@@ -38,6 +38,6 @@ Of course, GitHub was used to manage changes, work on separate branches, and com
 **Source Code:** https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/web/itemService.js 100% and https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/web/script.js 45%
 
 ## Software Reuse
-We reused the HTML and CSS from our first sprint (Deliverable 03). This includes the header, navigation, report form, and "Browse Items" page card. These components were all developed by our team. 
+We reused the HTML and CSS from our first sprint (Deliverable 03). This includes the header, navigation, report form, and "Browse Items" page card. These components were all developed by our team (Idris, Rikin, Edison, and Ajay).
 
 Reusing these components was beneficial as it reduced the amount of code we needed to write for this deliverable and let us focus on the backend by adapting the preexisting JavaScript to communicate with Express and replace session storage with SQLite. 

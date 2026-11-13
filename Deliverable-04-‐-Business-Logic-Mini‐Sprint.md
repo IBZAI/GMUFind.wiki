@@ -15,7 +15,7 @@ Node.js runs the backend, and Express is the server and handles GET and POST req
 Of course, GitHub was used to manage changes, work on separate branches, and combine our individual work to create our final product for this deliverable.
 
 ## Contributions and Design Decisions
-* **Idris:** Developed the Express server, established GET and POST routes, and checks for the required fields.
+* **Idris:** Developed the Express server, established GET and POST routes, and checks for the required fields. We chose Express because it works with our existing JavaScript code and provides the best/easiest way to handle/work with the APIs and verify reports on the server. We chose SQLite because it saves reports permanently in a local database file without requiring a separate databases and meeting the requirements of this deliverable. Also made it easy to set up and test.
 
 **Design Diagrams:** https://github.com/IBZAI/GMUFind/tree/final-deliverable-4/docs/diagrams/idris
 

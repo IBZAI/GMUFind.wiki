@@ -17,24 +17,25 @@ Of course, GitHub was used to manage changes, work on separate branches, and com
 
 **Design Diagrams:** https://github.com/IBZAI/GMUFind/tree/final-deliverable-4/docs/diagrams/idris
 
-**Source Code:** https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/server.js
+**Source Code:** https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/server.js 50% and https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/web/script.js 10% (merge integration)
 
 * **Rikin:** Connected the report form to the Express backend through POST /api/items. Implemented collecting entered item details, reading uploaded photos, and redirecting users to the "Browse Items" page after a successful submission.
 
 **Design Diagrams:** https://github.com/IBZAI/GMUFind/tree/final-deliverable-4/docs/diagrams/rikin
 
-**Source Code:** https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/web/script.js
+**Source Code:** https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/web/script.js 45%
+
 * **Edison:** Integrated SQLite storage, created the items table, and created queries to save and retrieve reports so that they stay after the server restarts.
 
 **Design Diagrams:** https://github.com/IBZAI/GMUFind/tree/final-deliverable-4/docs/diagrams/edison
 
-**Source Code:** https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/server.js
+**Source Code:** https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/server.js 50%
 
 * **Ajay:** Connected Browse Items to Express through GET /api/items. Created itemService.js to retrieve reports from the backend.
 
 **Design Diagrams:** https://github.com/IBZAI/GMUFind/tree/final-deliverable-4/docs/diagrams/ajay
 
-**Source Code:** https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/web/itemService.js and https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/web/script.js
+**Source Code:** https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/web/itemService.js 100% and https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/web/script.js 45%
 
 ## Software Reuse
 We reused the HTML and CSS from our first sprint (Deliverable 03). This includes the header, navigation, report form, and "Browse Items" page card. These components were all developed by our team. 

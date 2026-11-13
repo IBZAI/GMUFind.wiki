@@ -19,7 +19,11 @@ Of course, GitHub was used to manage changes, work on separate branches, and com
 
 **Source Code:** https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/server.js
 
-* **Rikin:** 
+* **Rikin:** Connected the report form to the Express backend through POST /api/items. Implemented collecting entered item details, reading uploaded photos, and redirecting users to the "Browse Items" page after a successful submission.
+
+**Design Diagrams:** https://github.com/IBZAI/GMUFind/tree/final-deliverable-4/docs/diagrams/rikin
+
+**Source Code:** https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/web/script.js
 * **Edison:**
 * **Ajay:**  
 

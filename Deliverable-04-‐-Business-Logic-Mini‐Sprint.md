@@ -24,7 +24,12 @@ Of course, GitHub was used to manage changes, work on separate branches, and com
 **Design Diagrams:** https://github.com/IBZAI/GMUFind/tree/final-deliverable-4/docs/diagrams/rikin
 
 **Source Code:** https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/web/script.js
-* **Edison:**
+* **Edison:** Integrated SQLite storage, created the items table, and created queries to save and retrieve reports so that they stay after the server restarts.
+
+**Design Diagrams:** https://github.com/IBZAI/GMUFind/tree/final-deliverable-4/docs/diagrams/edison
+
+**Source Code:** https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/server.js
+
 * **Ajay:**  
 
 ## Software Reuse

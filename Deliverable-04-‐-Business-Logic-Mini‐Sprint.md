@@ -1,3 +1,5 @@
+**FINAL SPRINT BUILD:** The completed implementation for this deliverable/sprint is in https://github.com/IBZAI/GMUFind/tree/final-deliverable-4
+
 ## Change Log
 For the fourth deliverable (November 10th), we started changing GMUFind from using browser session storage (for the sake of concept proof) to a layered design with a user interface, an Express application layer, and SQLite database storage. This change was made to meet the requirements of Deliverable 04 for server business logic and a database. 
 

@@ -30,7 +30,11 @@ Of course, GitHub was used to manage changes, work on separate branches, and com
 
 **Source Code:** https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/server.js
 
-* **Ajay:**  
+* **Ajay:** Connected Browse Items to Express through GET /api/items. Created itemService.js to retrieve reports from the backend.
+
+**Design Diagrams:** https://github.com/IBZAI/GMUFind/tree/final-deliverable-4/docs/diagrams/ajay
+
+**Source Code:** https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/web/itemService.js and https://github.com/IBZAI/GMUFind/blob/final-deliverable-4/web/script.js
 
 ## Software Reuse
 We reused the HTML and CSS from our first sprint (Deliverable 03). This includes the header, navigation, report form, and "Browse Items" page card. These components were all developed by our team. 

@@ -27,6 +27,8 @@ At the November 20 meeting, the GTA found no issues with our project thus no cha
 
 ## Takeaways from UX Design, Software Design, and Implementation
 
+### Three examples of UX design refining our product
+
 <img width="350" alt="image" src="https://github.com/user-attachments/assets/2f760246-931a-4d50-bdb8-6d9072e565c5" />
 
 1. **Keyword search above the listings:** Students can search by item type or description before scrolling through the cards/reported items. The placeholder text (not shown in the screenshot) when nothing has been typed yet into the search bar tells the user to search by type or description. The results also update as the user types for better flow. 
@@ -40,3 +42,14 @@ At the November 20 meeting, the GTA found no issues with our project thus no cha
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/48412ad0-a920-4d69-ae95-e7d5c687625e" />
 
 3. **Dedicated photo upload area:** The report form places a clearly labeled photo upload area at the top of the form. This makes it easy for the finder to attach a picture, giving students browsing the reported items another way to recognize their item.
+
+### Two examples of problems during design 
+<img width="600" alt="New Project (12)" src="https://github.com/user-attachments/assets/1b09ecc1-908f-4aa3-a931-ac5591ac3986" /><img width="347" height="263" alt="image" src="https://github.com/user-attachments/assets/ab1c145c-e130-4582-86f2-5a9cfa15f822" />
+
+1. When we first drafted what the Browse Items page would look like (left screenshot), we didn't realize how much the placement of the search bar mattered when it came to keeping the UI intuitive and appealing (so we left it out of the consolidated storyboard UI mock-up to cross that bridge later). After many attempts we decided to put it directly above the listed cards as it is the easiest spot for the student to find the search bar. It also allows for the student to see the listing of cards updating as they're typing.
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/90d43eed-c1e9-434a-a2b5-111dc81737d8" /> <img width="600" alt="image" src="https://github.com/user-attachments/assets/626161a3-8fad-4c60-9d95-0acae6c9909c" />
+
+2. Showing the options for the filters by default would add extra controls for students who only want to make a quick search. In response in the design phase, we decided that the filter options should be displayed only when a filter button is clicked (second screenshot) (Progressive Disclosure). 
+
+**IMPORTANT:** Our two UX categories for this deliverable are Search and Progressive Disclosure.

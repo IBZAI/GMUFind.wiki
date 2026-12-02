@@ -53,3 +53,7 @@ At the November 20 meeting, the GTA found no issues with our project thus no cha
 2. Showing the options for the filters by default would add extra controls for students who only want to make a quick search. In response in the design phase, we decided that the filter options should be displayed only when a filter button is clicked (second screenshot) (Progressive Disclosure). 
 
 **IMPORTANT:** Our two UX categories for this deliverable are Search and Progressive Disclosure.
+
+## What's Next for GMUFind
+
+Our next step is to let students submit ownership claims for reported items. The finder would be able to review a claim and decide to accept or reject it. If accepted, the finder and potential owner can coordinate pickup instructions. One the item is picked up, the item report can be marked as returned.

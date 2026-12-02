@@ -24,3 +24,19 @@ Keyword search reused the existing ItemService.getItems() method to load reports
 ## Agreement Minutes with the GTA
 
 At the November 20 meeting, the GTA found no issues with our project thus no changes were needed for everything made prior to this sprint. We then proposed to the GTA that the next feature we decided to work on for Deliverable 5 was the Search and Filter feature (GitHub issue #2). She agreed with our chosen feature.
+
+## Takeaways from UX Design, Software Design, and Implementation
+
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/2f760246-931a-4d50-bdb8-6d9072e565c5" />
+
+1. **Keyword search above the listings:** Students can search by item type or description before scrolling through the cards/reported items. The placeholder text (not shown in the screenshot) when nothing has been typed yet into the search bar tells the user to search by type or description. The results also update as the user types for better flow. 
+
+***
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/5a2204d4-e985-4af1-8211-dfeb057a3002" />
+
+2. **Consistent cards with photos and labeled details:** Every card displays the photo, description, date, and locations in the same spot and order. This makes it easier to compare similar posts (all pairs of keys, for example).
+
+***
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/48412ad0-a920-4d69-ae95-e7d5c687625e" />
+
+3. **Dedicated photo upload area:** The report form places a clearly labeled photo upload area at the top of the form. This makes it easy for the finder to attach a picture, giving students browsing the reported items another way to recognize their item.

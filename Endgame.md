@@ -1,6 +1,10 @@
 ## Change Log
 During the final sprint, we expanded the Browse Items page to support keyword search. The page already loaded found item reports from SQLite through Express. Keyword matching was added on the browse page and displays the relevant posts/reports/items.
 
+While designing the filtering feature, we realized that showing every filter option by default would add visual clutter for students who may not even want/need the filters. We added Item Type and Location Found filters that work together with the keyword search. The filter options appear only when the filter button is clicked on by a student. 
+
+Later in the sprint, we added an AI component to the project using Patriot AI so students could ask about a specific item report or about all currently listed items. We also added an Ask AI Popup where inputted questions are sent to Patriot AI along with relevant item details. The response of the AI appears in the very same popup.
+
 ## Technology Used
 We used HTML to structure the "Browse Items" page and report form, CSS for colors, style, and formatting. JavaScript handles item reports, requests to server, and displaying item reports. It also powers keyword search on the Browse Items page by matching the search text against item types and descriptions and updating the visible cards.
 

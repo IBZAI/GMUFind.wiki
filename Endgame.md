@@ -44,6 +44,8 @@ Diagrams: https://github.com/IBZAI/GMUFind/tree/ai-service/docs/deliverable-05-d
 
 Keyword search reused the existing ItemService.getItems() method to load reports and renderItemCard() to display cards that displayed matching item type or description. Reusing these functions from previous deliverables let the search feature use the same data and card layout as the Browse Items page.
 
+Original author of ItemService.getItems() and renderItemCard(): Rikin Shajeev
+
 ## Agreement Minutes with the GTA
 
 At the November 20 meeting, the GTA found no issues with our project thus no changes were needed for everything made prior to this sprint. We then proposed to the GTA that the next feature we decided to work on for Deliverable 5 was the Search and Filter feature (GitHub issue #2). She agreed with our chosen feature.

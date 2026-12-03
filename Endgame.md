@@ -33,6 +33,13 @@ Source code: https://github.com/IBZAI/GMUFind/blob/ai-service/web/script.js
 
 Diagrams: https://github.com/IBZAI/GMUFind/tree/ai-service/docs/deliverable-05-diagrams/rikin
 
+### Ajay Sivakumar - Patriot AI Integration
+Built the Ask AI interface on Browse Items, including the buttons (button next to filter button, buttons under each listing) and the interface for asking a question. Connected the interface to the server so Patriot AI receives the question with details about the relevant reported item/items.
+
+Source code: https://github.com/IBZAI/GMUFind/blob/ai-service/web/index.html, https://github.com/IBZAI/GMUFind/blob/ai-service/web/style.css, https://github.com/IBZAI/GMUFind/blob/ai-service/web/script.js, https://github.com/IBZAI/GMUFind/blob/ai-service/web/aiService.js, https://github.com/IBZAI/GMUFind/blob/ai-service/server.js, https://github.com/IBZAI/GMUFind/blob/ai-service/patriotAI.js
+
+Diagrams: https://github.com/IBZAI/GMUFind/tree/ai-service/docs/deliverable-05-diagrams/ajay
+
 ## Software Reuse
 
 Keyword search reused the existing ItemService.getItems() method to load reports and renderItemCard() to display cards that displayed matching item type or description. Reusing these functions from previous deliverables let the search feature use the same data and card layout as the Browse Items page.

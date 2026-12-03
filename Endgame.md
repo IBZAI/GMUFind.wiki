@@ -19,14 +19,14 @@ Source code: https://github.com/IBZAI/GMUFind/tree/keyword-search
 
 Diagrams: https://github.com/IBZAI/GMUFind/tree/ai-service/docs/deliverable-05-diagrams/idris
 
-### Edison Nguyen - Filter Interface
+### Edison Nguyen - Filter Interface (50% of overall Item Filtering feature)
 Built and styled the filter panel on the Browse Items page. Added the Filter button that opens and closes the panel, the Item Type and Location Found dropdowns, and the Clear Filters button.
 
 Source code: https://github.com/IBZAI/GMUFind/blob/ai-service/web/index.html, https://github.com/IBZAI/GMUFind/blob/ai-service/web/style.css, https://github.com/IBZAI/GMUFind/blob/ai-service/web/script.js
 
 Diagrams: https://github.com/IBZAI/GMUFind/tree/ai-service/docs/deliverable-05-diagrams/edison
 
-### Rikin Shajeev - Filter Logic
+### Rikin Shajeev - Filter Logic (50% of overall Item Filtering feature)
 Implemented the filtering logic on Browse Items page. Created the functionality for the Item Type and Location Found dropdowns from saved reports and combined both filters with the existing keyword search. Added logic to Clear Filters as well to reset the applied filters.
 
 Source code: https://github.com/IBZAI/GMUFind/blob/ai-service/web/script.js

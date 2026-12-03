@@ -24,8 +24,14 @@ Built and styled the filter panel on the Browse Items page. Added the Filter but
 
 Source code: https://github.com/IBZAI/GMUFind/blob/ai-service/web/index.html, https://github.com/IBZAI/GMUFind/blob/ai-service/web/style.css, https://github.com/IBZAI/GMUFind/blob/ai-service/web/script.js
 
-
 Diagrams: https://github.com/IBZAI/GMUFind/tree/ai-service/docs/deliverable-05-diagrams/edison
+
+### Rikin Shajeev - Filter Logic
+Implemented the filtering logic on Browse Items page. Created the functionality for the Item Type and Location Found dropdowns from saved reports and combined both filters with the existing keyword search. Added logic to Clear Filters as well to reset the applied filters.
+
+Source code: https://github.com/IBZAI/GMUFind/blob/ai-service/web/script.js
+
+Diagrams: https://github.com/IBZAI/GMUFind/tree/ai-service/docs/deliverable-05-diagrams/rikin
 
 ## Software Reuse
 

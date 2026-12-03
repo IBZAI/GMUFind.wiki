@@ -17,8 +17,15 @@ Created four diagrams illustrating the interface change (specifically on the Bro
 
 Source code: https://github.com/IBZAI/GMUFind/tree/keyword-search
 
-### Edison Nguyen - Filter Interface
+Diagrams: https://github.com/IBZAI/GMUFind/tree/ai-service/docs/deliverable-05-diagrams/idris
 
+### Edison Nguyen - Filter Interface
+Built and styled the filter panel on the Browse Items page. Added the Filter button that opens and closes the panel, the Item Type and Location Found dropdowns, and the Clear Filters button.
+
+Source code: https://github.com/IBZAI/GMUFind/blob/ai-service/web/index.html, https://github.com/IBZAI/GMUFind/blob/ai-service/web/style.css, https://github.com/IBZAI/GMUFind/blob/ai-service/web/script.js
+
+
+Diagrams: https://github.com/IBZAI/GMUFind/tree/ai-service/docs/deliverable-05-diagrams/edison
 
 ## Software Reuse
 

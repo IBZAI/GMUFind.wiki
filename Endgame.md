@@ -10,6 +10,8 @@ We used HTML to structure the "Browse Items" page and report form, CSS for color
 
 Node.js runs the backend, and Express is the server and handles GET and POST requests through /api/items. The server also checks required fields before accepting item reports. SQLite serves as database storage so reports remain available even after restarts.
 
+We used Patriot AI to answer questions about listed items. The server sends the student's question along with relevant item details to Patriot AI, and the same popup where the question is inputted, the response from the AI is displayed.
+
 Of course, GitHub was used to manage changes, work on separate branches, and combine our individual work to create our final product for this deliverable.
 
 ## Contributions and Design Decisions

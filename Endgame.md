@@ -17,6 +17,9 @@ Created four diagrams illustrating the interface change (specifically on the Bro
 
 Source code: https://github.com/IBZAI/GMUFind/tree/keyword-search
 
+### Edison Nguyen - Filter Interface
+
+
 ## Software Reuse
 
 Keyword search reused the existing ItemService.getItems() method to load reports and renderItemCard() to display cards that displayed matching item type or description. Reusing these functions from previous deliverables let the search feature use the same data and card layout as the Browse Items page.
